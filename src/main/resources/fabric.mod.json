@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "chestesp",
+  "version": "1.0.0",
+  "name": "Singleplayer Chest ESP",
+  "environment": "client",
+  "entrypoints": { "client": ["local.chestesp.ChestEsp"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "fabric-api": "*" }
+}
